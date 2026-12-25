@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+checkpoints/
+data_cache/
+.DS_Store
+.vscode/
+.idea/

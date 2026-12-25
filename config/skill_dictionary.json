@@ -1,0 +1,274 @@
+{
+  "skills": [
+    {
+      "canonical": "Python",
+      "category": "Programming Languages",
+      "aliases": ["python", "python3", "py"],
+      "regex": "\\bpython(?:3)?\\b"
+    },
+    {
+      "canonical": "SQL",
+      "category": "Programming Languages",
+      "aliases": ["sql", "tsql", "plsql", "postgresql", "mysql"],
+      "regex": "\\b(?:sql|t-sql|pl\\/sql|plsql|postgresql|mysql)\\b"
+    },
+    {
+      "canonical": "R",
+      "category": "Programming Languages",
+      "aliases": ["r programming", "r language", "r stats"],
+      "regex": "(?:\\b(?:r[\\s-]programming|r[\\s-]language|using\\s+r|r\\s+and\\s+python|python\\s+and\\s+r)\\b|\\br\\b(?=[,\\s\\.\\/\\;\\)\\]]|$)(?!\\s*&\\s*d\\b))"
+    },
+    {
+      "canonical": "C++",
+      "category": "Programming Languages",
+      "aliases": ["c++", "cpp"],
+      "regex": "(?:\\bc\\+\\+(?=[\\s,\\.;\\)/\\$]|$)|\\bcpp\\b)"
+    },
+    {
+      "canonical": ".NET",
+      "category": "Software Engineering",
+      "aliases": [".net", "dotnet", ".net core"],
+      "regex": "(?:(?<=\\s)\\.net(?=[\\s,\\.;\\)/\\$]|$)|^\\.net(?=[\\s,\\.;\\)/\\$]|$)|\\bdotnet\\b|\\b\\.net\\s+core\\b)"
+    },
+    {
+      "canonical": "Pandas",
+      "category": "Data Manipulation & Analysis",
+      "aliases": ["pandas"],
+      "regex": "\\bpandas\\b"
+    },
+    {
+      "canonical": "NumPy",
+      "category": "Data Manipulation & Analysis",
+      "aliases": ["numpy"],
+      "regex": "\\bnumpy\\b"
+    },
+    {
+      "canonical": "PySpark",
+      "category": "Big Data & Distributed Systems",
+      "aliases": ["pyspark", "apache spark", "spark"],
+      "regex": "\\b(?:pyspark|apache\\s+spark|spark(?:sql)?)\\b"
+    },
+    {
+      "canonical": "Apache Kafka",
+      "category": "Big Data & Distributed Systems",
+      "aliases": ["kafka", "apache kafka", "kafka streaming"],
+      "regex": "\\b(?:apache\\s+kafka|kafka(?:\\s+streams)?)\\b"
+    },
+    {
+      "canonical": "Hadoop",
+      "category": "Big Data & Distributed Systems",
+      "aliases": ["hadoop", "hdfs", "mapreduce", "hive"],
+      "regex": "\\b(?:hadoop|hdfs|mapreduce|apache\\s+hive|hive)\\b"
+    },
+    {
+      "canonical": "Databricks",
+      "category": "Big Data & Distributed Systems",
+      "aliases": ["databricks", "delta lake"],
+      "regex": "\\b(?:databricks|delta\\s+lake)\\b"
+    },
+    {
+      "canonical": "Snowflake",
+      "category": "Big Data & Distributed Systems",
+      "aliases": ["snowflake", "snowflake dw"],
+      "regex": "\\bsnowflake\\b"
+    },
+    {
+      "canonical": "Airflow",
+      "category": "Data Engineering & MLOps",
+      "aliases": ["airflow", "apache airflow"],
+      "regex": "\\b(?:apache\\s+)?airflow\\b"
+    },
+    {
+      "canonical": "dbt",
+      "category": "Data Engineering & MLOps",
+      "aliases": ["dbt", "data build tool"],
+      "regex": "\\b(?:dbt|data\\s+build\\s+tool)\\b"
+    },
+    {
+      "canonical": "Scikit-Learn",
+      "category": "Machine Learning",
+      "aliases": ["scikit-learn", "sklearn", "scikit learn"],
+      "regex": "\\b(?:scikit[\\s-]learn|sklearn)\\b"
+    },
+    {
+      "canonical": "TensorFlow",
+      "category": "Deep Learning",
+      "aliases": ["tensorflow", "tf2", "keras"],
+      "regex": "\\b(?:tensorflow|tf\\s?2(?:\\.0)?|keras)\\b"
+    },
+    {
+      "canonical": "PyTorch",
+      "category": "Deep Learning",
+      "aliases": ["pytorch", "torch"],
+      "regex": "\\b(?:pytorch|torch)\\b"
+    },
+    {
+      "canonical": "XGBoost",
+      "category": "Machine Learning",
+      "aliases": ["xgboost", "lightgbm", "catboost"],
+      "regex": "\\b(?:xgboost|lightgbm|catboost)\\b"
+    },
+    {
+      "canonical": "NLP",
+      "category": "AI & Natural Language Processing",
+      "aliases": ["nlp", "natural language processing", "spacy", "nltk", "huggingface", "transformers"],
+      "regex": "\\b(?:nlp|natural\\s+language\\s+processing|spacy|nltk|huggingface|transformers?)\\b"
+    },
+    {
+      "canonical": "LLM / RAG",
+      "category": "AI & Natural Language Processing",
+      "aliases": ["llm", "llms", "large language models", "rag", "retrieval augmented generation", "langchain", "llamaindex", "generative ai", "genai"],
+      "regex": "\\b(?:llms?|large\\s+language\\s+models?|rag|retrieval[\\s-]augmented\\s+generation|langchain|llamaindex|generative\\s+ai|genai)\\b"
+    },
+    {
+      "canonical": "Computer Vision",
+      "category": "AI & Natural Language Processing",
+      "aliases": ["computer vision", "opencv", "cnn", "image processing"],
+      "regex": "\\b(?:computer\\s+vision|opencv|cnn|image\\s+processing)\\b"
+    },
+    {
+      "canonical": "Power BI",
+      "category": "BI & Data Visualization",
+      "aliases": ["power bi", "powerbi", "dax"],
+      "regex": "\\b(?:power\\s*bi|dax)\\b"
+    },
+    {
+      "canonical": "Tableau",
+      "category": "BI & Data Visualization",
+      "aliases": ["tableau", "tableau server"],
+      "regex": "\\btableau(?:\\s+server)?\\b"
+    },
+    {
+      "canonical": "Excel",
+      "category": "BI & Data Visualization",
+      "aliases": ["excel", "vlookup", "pivot tables", "advanced excel"],
+      "regex": "\\b(?:excel|advanced\\s+excel|vlookup|pivot\\s+tables?|ms\\s+excel)\\b"
+    },
+    {
+      "canonical": "Looker",
+      "category": "BI & Data Visualization",
+      "aliases": ["looker", "lookml"],
+      "regex": "\\b(?:looker|lookml)\\b"
+    },
+    {
+      "canonical": "Statistics",
+      "category": "Math & Experimentation",
+      "aliases": ["statistics", "statistical modeling", "probability", "inferential statistics"],
+      "regex": "\\b(?:statistics|statistical\\s+modeling|probability|inferential\\s+statistics|bayesian)\\b"
+    },
+    {
+      "canonical": "A/B Testing",
+      "category": "Math & Experimentation",
+      "aliases": ["a/b testing", "ab testing", "hypothesis testing", "experimentation"],
+      "regex": "\\b(?:a\\/b\\s+testing|ab\\s+testing|hypothesis\\s+testing|multivariate\\s+testing|experimentation)\\b"
+    },
+    {
+      "canonical": "Time Series",
+      "category": "Math & Experimentation",
+      "aliases": ["time series", "arima", "forecasting", "prophet"],
+      "regex": "\\b(?:time[\\s-]series(?:\\s+forecasting)?|arima|prophet|demand\\s+forecasting)\\b"
+    },
+    {
+      "canonical": "AWS",
+      "category": "Cloud & DevOps",
+      "aliases": ["aws", "amazon web services", "s3", "ec2", "sagemaker", "redshift"],
+      "regex": "\\b(?:aws|amazon\\s+web\\s+services|s3|ec2|sagemaker|redshift)\\b"
+    },
+    {
+      "canonical": "GCP",
+      "category": "Cloud & DevOps",
+      "aliases": ["gcp", "google cloud", "bigquery", "vertex ai"],
+      "regex": "\\b(?:gcp|google\\s+cloud(?:\\s+platform)?|bigquery|vertex\\s+ai)\\b"
+    },
+    {
+      "canonical": "Azure",
+      "category": "Cloud & DevOps",
+      "aliases": ["azure", "azure ml", "azure devops", "synapse", "azure data factory"],
+      "regex": "\\b(?:azure|azure\\s+ml|azure\\s+synapse|azure\\s+data\\s+factory|azure\\s+devops)\\b"
+    },
+    {
+      "canonical": "Docker",
+      "category": "Cloud & DevOps",
+      "aliases": ["docker", "containerization", "containerized"],
+      "regex": "\\b(?:docker|container(?:ization|ized)?)\\b"
+    },
+    {
+      "canonical": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "aliases": ["kubernetes", "k8s", "helm"],
+      "regex": "\\b(?:kubernetes|k8s|helm)\\b"
+    },
+    {
+      "canonical": "Terraform",
+      "category": "Cloud & DevOps",
+      "aliases": ["terraform", "infrastructure as code", "iac"],
+      "regex": "\\b(?:terraform|iac|infrastructure\\s+as\\s+code)\\b"
+    },
+    {
+      "canonical": "CI/CD",
+      "category": "Cloud & DevOps",
+      "aliases": ["ci/cd", "continuous integration", "github actions", "jenkins"],
+      "regex": "\\b(?:ci\\/cd|continuous\\s+integration|continuous\\s+deployment|github\\s+actions|jenkins)\\b"
+    },
+    {
+      "canonical": "Git",
+      "category": "Cloud & DevOps",
+      "aliases": ["git", "github", "gitlab"],
+      "regex": "\\b(?:git|github|gitlab|version\\s+control)\\b"
+    },
+    {
+      "canonical": "MongoDB",
+      "category": "Databases & Storage",
+      "aliases": ["mongodb", "mongo atlas", "documentdb"],
+      "regex": "\\b(?:mongodb|mongo\\s+atlas|documentdb)\\b"
+    },
+    {
+      "canonical": "NoSQL",
+      "category": "Databases & Storage",
+      "aliases": ["nosql", "cassandra", "dynamodb", "redis", "couchbase"],
+      "regex": "\\b(?:nosql|cassandra|dynamodb|redis|couchbase)\\b"
+    },
+    {
+      "canonical": "ETL / ELT",
+      "category": "Data Engineering & MLOps",
+      "aliases": ["etl", "elt", "data pipelines", "cdc", "change data capture"],
+      "regex": "\\b(?:etl|elt|data\\s+pipelines?|cdc|change\\s+data\\s+capture)\\b"
+    },
+    {
+      "canonical": "Apache Flink",
+      "category": "Big Data & Distributed Systems",
+      "aliases": ["flink", "apache flink"],
+      "regex": "\\b(?:apache\\s+)?flink\\b"
+    },
+    {
+      "canonical": "Apache Iceberg",
+      "category": "Big Data & Distributed Systems",
+      "aliases": ["iceberg", "apache iceberg"],
+      "regex": "\\b(?:apache\\s+)?iceberg\\b"
+    },
+    {
+      "canonical": "Scala",
+      "category": "Programming Languages",
+      "aliases": ["scala"],
+      "regex": "\\bscala\\b"
+    },
+    {
+      "canonical": "Java",
+      "category": "Programming Languages",
+      "aliases": ["java"],
+      "regex": "\\bjava\\b"
+    },
+    {
+      "canonical": "MLflow",
+      "category": "Data Engineering & MLOps",
+      "aliases": ["mlflow", "kubeflow", "mlops"],
+      "regex": "\\b(?:mlflow|kubeflow|mlops)\\b"
+    },
+    {
+      "canonical": "Vector Databases",
+      "category": "AI & Natural Language Processing",
+      "aliases": ["vector databases", "vector db", "pinecone", "milvus", "weaviate", "qdrant", "chromadb", "faiss"],
+      "regex": "\\b(?:vector\\s+(?:db|database)s?|pinecone|milvus|weaviate|qdrant|chromadb|faiss)\\b"
+    }
+  ]
+}
