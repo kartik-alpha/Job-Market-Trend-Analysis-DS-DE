@@ -10,32 +10,32 @@ A complete, end-to-end distributed Big Data streaming pipeline and real-time int
 
 ```mermaid
 flowchart TD
-    subgraph Phase 1: Data Harvesting
-        A1["Naukri.com Live Scraper<br/>(Selenium Headless Chrome + BS4)"] -->|Raw HTML / JSON| A2["Parallel ThreadPoolExecutor<br/>Rotating User-Agents & Jitter"]
-        A3["Fallback & Mock Generator<br/>(--fallback-sample)"] -.->|Fallback Payload| A2
+    subgraph P1["Phase 1: Data Harvesting"]
+        A1["Naukri.com Live Scraper<br/>(Selenium Headless Chrome + BS4)"] -->|"Raw HTML / JSON"| A2["Parallel ThreadPoolExecutor<br/>Rotating User-Agents & Jitter"]
+        A3["Fallback & Mock Generator<br/>(--fallback-sample)"] -.->|"Fallback Payload"| A2
     end
 
-    subgraph Phase 2: Distributed Message Streaming
-        A2 -->|UTF-8 JSON Payloads| B1["Kafka Producer Service<br/>(localhost:9092)"]
-        B1 -->|Async Publish / Callbacks| B2["Kafka Topic: naukri_jobs_stream"]
-        B1 -.->|Broker Offline| B3["Resilient Local Queue Buffer"]
+    subgraph P2["Phase 2: Distributed Message Streaming"]
+        A2 -->|"UTF-8 JSON Payloads"| B1["Kafka Producer Service<br/>(localhost:9092)"]
+        B1 -->|"Async Publish / Callbacks"| B2["Kafka Topic: naukri_jobs_stream"]
+        B1 -.->|"Broker Offline"| B3["Resilient Local Queue Buffer"]
     end
 
-    subgraph Phase 3: Distributed Micro-Batch & NLP Engine
-        B2 -->|Continuous Micro-Batches| C1["PySpark Structured Streaming<br/>readStream(kafka)"]
-        B3 -->|Micro-Batch Reader| C2["Resilient Stream Runner"]
+    subgraph P3["Phase 3: Distributed Micro-Batch & NLP Engine"]
+        B2 -->|"Continuous Micro-Batches"| C1["PySpark Structured Streaming<br/>readStream(kafka)"]
+        B3 -->|"Micro-Batch Reader"| C2["Resilient Stream Runner"]
         C1 & C2 --> C3["Text Normalization<br/>Strip HTML & Clean Tokens"]
         C3 --> C4["Regex & Token-Boundary UDF<br/>(Preserves C++, .NET, CI/CD, Power BI, R)"]
         C4 --> C5["Deduplicated Canonical Skills<br/>+ Enriched Metadata"]
     end
 
-    subgraph Phase 4: NoSQL Persistence & Index Optimization
-        C5 -->|writeStream.foreachBatch()| D1["MongoDB Persistence Layer<br/>job_market_db.job_analytics"]
-        D2["Index Initializer<br/>Compound & Multikey Indexes"] -->|Enforce Indexes| D1
+    subgraph P4["Phase 4: NoSQL Persistence & Index Optimization"]
+        C5 -->|"writeStream.foreachBatch()"| D1["MongoDB Persistence Layer<br/>job_market_db.job_analytics"]
+        D2["Index Initializer<br/>Compound & Multikey Indexes"] -->|"Enforce Indexes"| D1
     end
 
-    subgraph Phase 5: Decision Support Analytics Dashboard
-        D1 -->|Aggregation Pipelines<br/>$match, $unwind, $group| E1["Streamlit + Plotly Express App"]
+    subgraph P5["Phase 5: Decision Support Analytics Dashboard"]
+        D1 -->|"Aggregation Pipelines<br/>$match, $unwind, $group"| E1["Streamlit + Plotly Express App"]
         E1 --> F1["KPI Metric Cards<br/>(Total Jobs, #1 Skill, Dominant Hub, DS:DE Split)"]
         E1 --> F2["Trend Analysis Over Time<br/>(Daily Postings & Top 5 Skill Demand)"]
         E1 --> F3["Comparative Skill Analytics<br/>(Data Scientist vs Data Engineer)"]
